@@ -18,12 +18,6 @@ Soy Leonardo, desarrollador web apasionado por crear sistemas funcionales y bien
 | ☕ Java (Swing, NetBeans) | Básico | Aplicaciones de escritorio |
 
 
-# 💻 Proyectos destacados
-
-- [Portafolio Personal](https://leonardosuarez08.github.io)  
-  Sitio web con mis proyectos y contacto.
-
-
 # 📫 Cómo contactarme
 - ✉️ **Correo:** leonardosuarez08@gmail.com  
 - 🌐 **Portafolio:** [leonardosuarez08.github.io](https://leonardosuarez08.github.io)  
