@@ -20,7 +20,7 @@ Soy Leonardo, desarrollador web apasionado por crear sistemas funcionales y bien
 
 # 📫 Cómo contactarme
 - ✉️ **Correo:** leonardosuarez08@gmail.com  
-- 🌐 **Portafolio:** [leonardosuarez08.github.io](https://leonardosuarez08.github.io)  
+- 🌐 **Portafolio:** [leonardosuarez08.github.io](https://LeonardoSuarez08.github.io)  
 
 
 # 🎨 Un poco de mí
